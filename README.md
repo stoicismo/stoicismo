@@ -1,18 +1,16 @@
 # Gabriel — Fedora
 
-High school student studying computer science. I build software to
-understand how systems work: parsers, indexes, HTTP pipelines, and tools
-that audit or watch other software. Most of my projects start as a
-question about infrastructure I was already looking at.
+High school student studying computer science. Parsers, indexes, HTTP pipelines, and tools
+that audit or watch other software. 
 
 ## Interests
 
 Software engineering · defensive security · automation · HTTP and data
-extraction · desktop applications
+extraction · desktop applications · web exploitation · embedded · gnu/linux system
 
 ## Stack
 
-Python · Go · SQLite · Fyne · HTTP tooling
+Python · Go · SQLite · Fyne · HTTP tooling · html/css · more on telegram: unanimated
 
 The repositories below are written in Python (standard library where it
 suffices) and Go. I prefer small dependency footprints and code that can
@@ -41,6 +39,10 @@ visible-text extraction, and SQLite snapshots with unified diffs.
 in Go (Fyne). Backwards tail reads of large files, live polling with
 rotation detection, level filtering, and a persisted dark/light theme
 with translucent surfaces over a gradient backdrop.
+
+### other repo
+
+easy projects just for example.
 
 ## Elsewhere
 
